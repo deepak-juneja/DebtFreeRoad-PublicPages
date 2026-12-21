@@ -18,9 +18,12 @@ No. Ask your lender for an official payoff quote first. The real amount includes
 Part of a mortgage payment that goes to property taxes and insurance, not the loan. Enter it so the app counts only the rest toward paying down your balance.
 
 **How do I delete a debt?**
-Swipe left on it in the list and tap Delete. It can't be restored.
+Swipe left on it in the list and tap Delete. It's also removed from your other devices, and it can't be restored.
+
+**My loans aren't syncing to my other device.**
+Both devices need to be signed in to the same Apple Account, with iCloud turned on (Settings → your name → iCloud). In Debt Free Road, open Settings (the gear) to see whether iCloud Sync is on. Changes can take a minute to arrive.
 
 **Does the app connect to my bank?**
-Not yet. You enter your loan details yourself, and they stay on your phone.
+Not yet. You enter your loan details yourself. They stay on your phone and in your private iCloud.
 
 [Privacy Policy](privacy.html)
