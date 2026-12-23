@@ -9,7 +9,7 @@ Need help or have a suggestion? Email [daily-helper-apps@hotmail.com](mailto:dai
 ## Common questions
 
 **Why is my balance different from my lender's?**
-Debt Free Road estimates your balance from the numbers you entered, assuming every payment is made on schedule. Rate changes, fees, escrow changes, and late or extra payments can make it drift. Open the debt, tap Update, and enter the balance from your latest statement to bring it back in line.
+Debt Free Road estimates your balance from the numbers you entered, assuming every payment is made on schedule. Rate changes, fees, escrow changes, and late or extra payments can make it drift. Open the debt, tap Edit, and enter the balance from your latest statement to bring it back in line.
 
 **Can I use the payoff amount to pay off my loan?**
 No. Ask your lender for an official payoff quote first. The real amount includes daily interest up to the day your payment arrives, plus any fees.
